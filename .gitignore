@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+renders/
+*.mp4
+*.webm
+.venv/
+
